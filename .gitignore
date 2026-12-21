@@ -1,0 +1,44 @@
+# --- Data and competition outputs (never committed) ---
+input/
+output/
+*.csv
+*.zip
+
+# --- Environments and caches ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+catboost_info/
+lightning_logs/
+.optuna/
+*.db
+
+# --- Secrets ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Official course material (not redistributed) ---
+tutorial.ipynb
+competition_tutorial.pptx
+README.ipynb
+HomeCredit_columns_description.xlsx
+
+# --- Superseded draft notebook (final notebook is GCI_World_2026_Submission1.ipynb) ---
+GCI_World_2026_Submission.ipynb
+
+# --- Local backups of unscrubbed originals ---
+.backup/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
