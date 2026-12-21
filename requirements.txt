@@ -1,0 +1,25 @@
+# Runtime dependencies for GCI_World_2026_Submission1.ipynb
+# Pins are the versions resolved in the author's local .venv (Python 3.12).
+# The reported results were produced on Google Colab with slightly different versions:
+#   numpy 2.1.3, pandas 2.2.3, lightgbm 4.6.0, xgboost 3.4.1, scikit-learn 1.6.1, scipy 1.16.3, catboost 1.2.10
+# (printed by the last cell of the notebook). The notebook has NOT been re-run against the pins below.
+#
+# License summary (read from installed package metadata; all permissive, none GPL/AGPL/LGPL/SSPL):
+#   numpy BSD-3-Clause | pandas BSD-3-Clause | scipy BSD-3-Clause | scikit-learn BSD-3-Clause
+#   matplotlib PSF-style (matplotlib license) | seaborn BSD-3-Clause
+#   lightgbm MIT | xgboost Apache-2.0 | catboost Apache-2.0 | optuna MIT
+# Known-CVE check: NOT performed (no offline vulnerability scanner available). Run `pip-audit` before relying on these pins.
+
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn>=0.13        # not installed in the local .venv; version not verified, BSD-3-Clause
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+optuna==5.0.0
+
+# To execute the notebook locally you also need a notebook front-end, e.g.:
+#   pip install jupyterlab
