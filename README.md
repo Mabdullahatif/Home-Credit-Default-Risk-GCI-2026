@@ -18,6 +18,8 @@ Credit-default prediction on tabular application data: unsupervised feature impu
 
 For comparison, the local out-of-fold estimate below is 0.7640. The private leaderboard scores the full held-out test set, whereas out-of-fold AUC is measured on training folds, so the two are not directly comparable.
 
+An 8-slide summary of the approach is in [`presentation/GCI_World_2026_Competition_Carousel.pdf`](presentation/GCI_World_2026_Competition_Carousel.pdf).
+
 ### Local validation
 
 Local, trusted score: out-of-fold (OOF) ROC-AUC under stratified 5-fold CV on 171,202 training rows (8.07% positives).
@@ -157,11 +159,16 @@ not a proven ceiling. Details and provenance of every number: [`docs/experiment_
 ├── requirements.txt
 ├── data/
 │   └── README.md                      # where to put the (not included) data
-└── docs/
-    ├── methodology.md                 # pipeline, features, models, blending
-    ├── experiment_log.md              # experiments, plateau analysis, provenance
-    └── figures/
-        └── eda_target_and_ext_sources.png
+├── docs/
+│   ├── methodology.md                 # pipeline, features, models, blending
+│   ├── experiment_log.md              # experiments, plateau analysis, provenance
+│   └── figures/
+│       └── eda_target_and_ext_sources.png
+└── presentation/
+    ├── GCI_World_2026_Competition_Carousel.pdf   # 8-slide summary
+    ├── build_carousel.py              # regenerates charts, HTML and PDF (needs matplotlib + Google Chrome)
+    ├── carousel.html
+    └── figures/                       # charts used in the slides
 ```
 
 Git-ignored and not distributed: `input/` (course data), `output/` (generated submission), course tutorial and README files, the
