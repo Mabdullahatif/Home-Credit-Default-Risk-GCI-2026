@@ -1,6 +1,6 @@
 # Home Credit Default Risk: GCI World 2026 In-Class Competition
 
-Credit-default prediction on tabular application data: unsupervised feature imputation, Optuna-tuned LightGBM / CatBoost / XGBoost and a rank-averaged blend, reaching **0.7640 out-of-fold ROC-AUC** with stratified 5-fold CV and a **leaderboard AUC of 0.7669, top 16% of 9,000+ submissions**.
+Credit-default prediction on tabular application data: unsupervised feature imputation, Optuna-tuned LightGBM / CatBoost / XGBoost and a rank-averaged blend, reaching **0.7640 out-of-fold ROC-AUC** with stratified 5-fold CV and a **final private leaderboard AUC of 0.7669, top 16% of 9,000+ submissions**.
 
 ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
@@ -13,10 +13,10 @@ Credit-default prediction on tabular application data: unsupervised feature impu
 
 | | |
 |---|---|
-| **Final leaderboard AUC** | **0.7669** |
+| **Final private leaderboard AUC** | **0.7669** |
 | **Rank** | **Top 16%** of 9,000+ submissions |
 
-For comparison, the local out-of-fold estimate below is 0.7640. The two are measured on different data (training folds vs. the held-out test set), so they are not directly comparable.
+For comparison, the local out-of-fold estimate below is 0.7640. The private leaderboard scores the full held-out test set, whereas out-of-fold AUC is measured on training folds, so the two are not directly comparable.
 
 ### Local validation
 
